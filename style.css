@@ -1,0 +1,665 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  margin: auto;
+  max-width: 1440px;
+}
+
+/* nav CSS start */
+
+nav {
+  text-align: center;
+  padding: 24px 80px;
+}
+
+.log_nav {
+  vertical-align: middle;
+}
+
+nav ul {
+  display: inline-block;
+  vertical-align: middle;
+  margin: auto 320px;
+}
+
+nav li {
+  display: inline-block;
+  padding-right: 56px;
+  font-weight: 400;
+  line-height: 120%;
+  color: #282a3a;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+nav li:hover {
+  color: #6d1600;
+}
+
+.icons {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.icons svg:first-child {
+  margin-right: 16px;
+}
+
+.icons svg {
+  fill: #282a3a;
+}
+
+/* nav CSS end */
+
+/* header CSS start */
+
+header {
+  padding: 80px 0 0;
+  text-align: center;
+}
+
+.header {
+  margin: auto;
+  max-width: 630px;
+  width: 100%;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 120%;
+  text-align: center;
+  color: #282a3a;
+  margin-bottom: 24px;
+}
+
+.header p:first-of-type {
+  font-size: 20px;
+  line-height: 160%;
+  text-align: center;
+  font-weight: 400;
+  display: inline-block;
+}
+
+.explore {
+  color: #fff;
+  margin: 24px auto 80px auto;
+  max-width: 363px;
+  border-radius: 0 32px;
+  border: 1px solid transparent;
+  background-color: #6d1600;
+  padding: 24px 48px;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.explore:hover {
+  border: 1px solid #6d1600;
+  background-color: transparent;
+  color: #6d1600;
+}
+
+.explore p {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  vertical-align: middle;
+  text-transform: uppercase;
+}
+
+.explore svg {
+  margin-left: 20px;
+  vertical-align: middle;
+}
+
+.coffee_pics img:nth-child(odd) {
+  border-radius: 0 80px;
+}
+
+.coffee_pics img:not(:last-child) {
+  margin-right: 16px;
+}
+
+.coffee_pics img:nth-child(even) {
+  border-radius: 80px 0;
+}
+
+.coffee_pics {
+  margin-bottom: 80px;
+}
+
+.line_ {
+  border: 0.5px solid #282a3a;
+  width: 1120px;
+  color: #282a3a;
+  margin: auto;
+}
+
+.inform_div {
+  max-width: 280px;
+  width: 100%;
+  display: inline-block;
+  padding: 0 40px;
+  border: 1px solid transparent;
+  transition: 0.8s;
+}
+
+.inform_div:hover {
+  box-shadow: 10px 10px 10px #6d1600;
+  border: 1px solid #6d1600;
+}
+
+.main_infor_div div:not(:last-child) {
+  border-right: 0.5px solid #282a3a;
+}
+
+.main_infor_div div:nth-of-type(2) {
+  margin: 80px auto;
+}
+
+.inform_div h2 {
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  font-size: 64px;
+}
+
+.inform_div p {
+  font-weight: 400;
+  line-height: 120%;
+  font-size: 24px;
+}
+/* header CSS end */
+
+/* Section 1 CSS start */
+
+.menu {
+  display: inline-block;
+}
+
+.sections {
+  text-align: center;
+  padding: 80px 80px;
+}
+
+.sec__header {
+  margin-bottom: 80px;
+}
+
+.sec__header p {
+  font-weight: 400;
+  line-height: 120%;
+  color: #282a3a;
+  font-size: 24px;
+  opacity: 0.56;
+  display: inline-block;
+}
+
+h2 {
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 120%;
+  color: #282a3a;
+}
+
+.section_1 ul {
+  display: inline-block;
+  background: #f6f6f6;
+  border-radius: 40px;
+  padding: 8px;
+  max-width: 556px;
+  width: 100%;
+  margin-bottom: 40px;
+  cursor: pointer;
+}
+
+.section_1 li {
+  opacity: 0.7;
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0.02em;
+  color: #282a3a;
+  font-size: 24px;
+  display: inline-block;
+  padding: 16px 50px;
+  transition: 0.8s;
+}
+
+.section_1 li:hover {
+  background-color: #fff;
+  border-radius: 40px;
+}
+
+.coffee_menu .menu img {
+  border-radius: 0 40px;
+  width: 302px;
+}
+
+.menu {
+  border-top-right-radius: 40px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.menu:hover {
+  box-shadow: 5px 5px 10px #8b3f0c;
+}
+
+.menu p:not(:nth-child(6)) {
+  display: inline-block;
+}
+
+.menu p:first-of-type {
+  display: block;
+  font-weight: 600;
+  line-height: 140%;
+  font-size: 24px;
+}
+
+.menu p:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.lorem_ispum {
+  font-weight: 400;
+  line-height: 140%;
+  color: #282a3a;
+  font-size: 16px;
+  opacity: 0.72;
+}
+
+.menu p:last-child {
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0.02em;
+  font-size: 20px;
+  opacity: 0.7;
+}
+
+.menu p:last-child::after {
+  content: "+";
+  border-radius: 8px;
+  color: #fff;
+  background-color: #6d1600;
+  padding: 4px 35px;
+  margin-left: 130px;
+}
+
+.rating {
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0.02em;
+  color: #282a3a;
+  font-size: 20px;
+  opacity: 0.7;
+}
+
+.review {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  opacity: 0.72;
+  color: #282a3a;
+}
+
+.menu {
+  max-width: 302px;
+  width: 100%;
+  text-align: left;
+}
+
+.menu_content {
+  padding: 16px 24px;
+}
+
+.coffee_menu .menu:not(:last-child) {
+  margin-right: 20px;
+}
+
+/* Section 1 CSS end */
+
+/* Section 2 CSS start */
+
+.content_w_pics {
+  margin: auto;
+}
+
+.content {
+  max-width: 600px;
+  width: 100%;
+  font-weight: 400;
+  line-height: 160%;
+  font-size: 20px;
+  text-align: left;
+  display: inline-block;
+  margin-right: 80px;
+  vertical-align: middle;
+}
+
+.content p:not(.read_more p) {
+  text-align: left;
+  margin-bottom: 25px;
+  vertical-align: middle;
+}
+
+.read_more {
+  display: inline-block;
+  border-radius: 0 32px;
+  max-width: 280px;
+  width: 100%;
+  padding: 24px 48px;
+  background-color: #6d1600;
+  color: #fff;
+  border: 1px solid transparent;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.read_more:hover {
+  border: 1px solid #6d1600;
+  background-color: transparent;
+  color: #6d1600;
+  fill: #6d1600;
+}
+
+.read_more p {
+  display: inline-block;
+}
+
+.read_more svg {
+  margin-left: 23px;
+  vertical-align: middle;
+}
+
+.section_2 img:first-of-type {
+  border-radius: 0 120px;
+  vertical-align: bottom;
+  margin-right: 24px;
+}
+
+.section_2 img:nth-of-type(2) {
+  border-radius: 120px 0;
+  vertical-align: top;
+}
+
+/* Section 2 CSS end */
+
+/* Section 3 CSS start */
+
+.buyer_name_rate {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.buyer {
+  display: inline-block;
+  text-align: left;
+  padding: 24px 40px;
+  max-width: 405px;
+  vertical-align: top;
+  width: 100%;
+}
+
+.rate_star {
+  text-align: left;
+  cursor: pointer;
+}
+
+.rate_star svg path:hover {
+  fill: #ffb31f;
+}
+
+.buyer img {
+  vertical-align: middle;
+  margin-right: 16px;
+}
+
+.buyer_name_rate p {
+  text-align: left;
+  font-weight: 600;
+  line-height: 120%;
+  text-align: center;
+  font-size: 20px;
+}
+
+.buyer p:last-child {
+  text-align: left;
+  margin-top: 16px;
+  max-width: 325px;
+  width: 100%;
+  font-weight: 400;
+  line-height: 140%;
+  font-size: 20px;
+}
+
+.buyers ~ svg {
+  margin-top: 40px;
+}
+
+/* Section 3 CSS end */
+
+/* section 4 CSS start */
+
+.articl {
+  display: inline-block;
+  margin: auto;
+  max-width: 406px;
+  border: 1px solid #d9d9d9;
+  border-radius: 0 96px 0 40px;
+  padding: 16px;
+  vertical-align: top;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.articl:hover {
+  box-shadow: 5px 5px 10px #8b3f0c;
+}
+
+.articl img {
+  width: 373px;
+  margin: auto;
+  border-radius: 0 96px;
+}
+
+.articl p {
+  vertical-align: middle;
+  display: inline-block;
+}
+
+.articl svg {
+  vertical-align: middle;
+}
+
+/* .top_cont{
+  max-width: 373px;
+  width: 100%;
+} */
+
+.top_cont p {
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0.02em;
+  font-size: 14px;
+}
+
+.top_cont p:first-of-type {
+  margin-right: 195px;
+}
+
+.top_cont + p {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 140%;
+  color: #282a3a;
+  text-align: left;
+  margin: 16px auto;
+}
+
+.details {
+  text-align: right;
+}
+
+.articl:not(:last-of-type) {
+  margin-right: 27px;
+}
+
+.section_4 .read_more {
+  margin-top: 80px;
+}
+
+.section_4 .read_more p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+}
+
+/* section 4 CSS end */
+
+/* footer start */
+
+footer {
+  background-color: #282a3a;
+  padding: 80px;
+}
+
+.ngopi {
+  max-width: 382px;
+  width: 100%;
+  color: #fff;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 80px;
+}
+
+.ngopi svg {
+  vertical-align: middle;
+  margin-right: 24px;
+}
+
+.ngopi p:first-of-type {
+  vertical-align: middle;
+  display: inline-block;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 120%;
+}
+
+.ngopi p:nth-child(3n) {
+  font-weight: 400;
+  line-height: 160%;
+  font-size: 20px;
+  margin: 32px auto;
+}
+
+.ngopi p:nth-child(4n) {
+  display: block;
+  max-width: 195px;
+  width: 100%;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+dl {
+  display: inline-block;
+  color: #fff;
+  vertical-align: top;
+}
+
+dt {
+  font-weight: 400;
+  line-height: 140%;
+  text-align: left;
+  font-size: 28px;
+  margin: auto 100px 24px auto;
+}
+
+dd {
+  margin-bottom: 16px;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.links {
+  display: inline-block;
+}
+
+.links dl:nth-of-type(3) dd {
+  display: inline-block;
+}
+
+.links dl:nth-of-type(3) dd:not(:last-child) {
+  margin-right: 8px;
+}
+
+.links dl:last-of-type {
+  display: block;
+  margin-top: 40px;
+}
+
+.email {
+  max-width: 818px;
+  width: 100%;
+  border-radius: 16px;
+  padding: 8px 8px 8px 24px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.email input::placeholder {
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.email input {
+  background-color: transparent;
+  display: inline-block;
+  border-style: none;
+}
+
+form {
+  display: inline-block;
+}
+
+.email svg {
+  vertical-align: middle;
+}
+
+.email input[type="email"] {
+  padding: 15px 5px;
+  color: #fff;
+  vertical-align: middle;
+  font-weight: 400;
+  font-size: 10px;
+  border: 1px solid transparent;
+  outline: none;
+  transition: 0.5s;
+}
+
+.email input[type="email"]:focus {
+  border: 1px solid#555;
+}
+
+.email input[type^="submit"] {
+  border-radius: 8px;
+  width: 179px;
+  padding: 16px 64px;
+  margin: auto;
+  background: #6d1600;
+  color: #fff;
+  font-weight: 400;
+  border: 2px solid transparent;
+  font-size: 20px;
+  transition: 0.5s;
+}
+
+.email input[type^="submit"]:hover {
+  background-color: transparent;
+
+  border: 2px solid #282a3a;
+}
+/* footer end */
